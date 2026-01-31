@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coastal Connect | Connect with History. Embrace the Coast.</title>
+    
+    <!-- SEO -->
+    <meta name="description" content="Experience Ghana’s rich coastal heritage through immersive stories, visuals, and community-driven tourism with Coastal Connect.">
+    <meta name="theme-color" content="#000000">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Audio Toggle (Fixed) -->
+    <button id="audio-toggle" class="audio-toggle" aria-label="Toggle Sound">
+        <span class="audio-icon">
+            <svg viewBox="0 0 24 24" fill="none" class="icon-play"><path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.54 8.46C16.4774 9.39764 17.004 10.6692 17.004 11.995C17.004 13.3208 16.4774 14.5924 15.54 15.53" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" class="icon-mute hidden"><path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="23" y1="9" x2="17" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="17" y1="9" x2="23" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="audio-label">Sound On</span>
+    </button>
+
+    <audio id="bg-audio" loop>
+        <source src="assets/CC JINGLE.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/coastallogopng.png" alt="Coastal Connect Logo" class="nav-logo-img">
+        </div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#featured">Heritage</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact" class="btn-nav">Get Involved</a>
+        </div>
+        <div class="mobile-menu-btn">
+            <span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline id="hero-video" poster="assets/PHOTO-2026-01-21-23-57-12_4.jpg">
+                <source src="assets/VIDEO AD.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title reveal-text">
+                <span class="line">Connect with History.</span>
+                <span class="line">Embrace the Coast.</span>
+            </h1>
+            <p class="hero-subtitle reveal-text delay-1">
+                Experience Ghana’s rich coastal heritage through immersive stories, visuals, and community-driven tourism.
+            </p>
+            <div class="hero-cta reveal-text delay-2">
+                <a href="#featured" class="btn btn-primary">Explore Christianborg Castle</a>
+                <a href="#visit" class="btn btn-secondary">Plan Your Visit</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text" data-scroll>
+                        <h2 class="section-title">A Heritage Reconnected</h2>
+                        <p class="section-desc">
+                            Coastal Connect is more than a tourism initiative. It is a bridge to the past.
+                            We reconnect people with Ghana’s historic coastal landmarks through storytelling, 
+                            digital experiences, and community engagement.
+                        </p>
+                        <ul class="about-features">
+                            <li><span>01</span> Storytelling</li>
+                            <li><span>02</span> Digital Experiences</li>
+                            <li><span>03</span> Community</li>
+                        </ul>
+                    </div>
+                    <div class="about-visual" data-scroll>
+                        <!-- Using one of the provided photos -->
+                        <div class="image-reveal">
+                            <img src="assets/PHOTO-2026-01-21-23-57-11_2.jpg" alt="Coastal view">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Heritage Site -->
+        <section id="featured" class="section featured-section black-bg">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="overline">Featured Landmark</span>
+                    <h2 class="section-title white-text">Christianborg Castle</h2>
+                    <p class="section-desc white-text">Osu Castle – A symbol of history, resilience, and cultural exchange.</p>
+                </div>
+
+                <div class="castle-showcase">
+                    <div class="carousel-container">
+                        <!-- Placeholder for carousel logic -->
+                        <div class="carousel-track">
+                            <div class="carousel-item active">
+                                <img src="assets/PHOTO-2026-01-21-23-57-10.jpg" alt="Christianborg Castle View 1">
+                                <div class="caption">The Historic Walls</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/PHOTO-2026-01-21-23-57-10_1.jpg" alt="Christianborg Castle View 2">
+                                <div class="caption">Coastal Defense</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/PHOTO-2026-01-21-23-57-11.jpg" alt="Christianborg Castle View 3">
+                                <div class="caption">Osu Coastline</div>
+                            </div>
+                        </div>
+                        <div class="carousel-controls">
+                            <button class="prev-btn" aria-label="Previous">←</button>
+                            <button class="next-btn" aria-label="Next">→</button>
+                        </div>
+                    </div>
+                    
+                    <div class="castle-info">
+                        <div class="info-card">
+                            <h3>What to Expect</h3>
+                            <ul>
+                                <li>Historical Narratives</li>
+                                <li>Visual Storytelling</li>
+                                <li>Coastal Atmosphere</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="full-width-visual">
+                <div class="parallax-bg" style="background-image: url('assets/PHOTO-2026-01-21-23-59-35.jpg');"></div>
+                <div class="visual-content">
+                    <h2>Experience the Coast</h2>
+                    <p>More than history—this is a full coastal experience.</p>
+                </div>
+            </div>
+            
+            <div class="experience-gallery">
+                <div class="gallery-item"><img src="assets/PHOTO-2026-01-21-23-57-11_4.jpg" alt="Lifestyle 1"></div>
+                <div class="gallery-item"><img src="assets/PHOTO-2026-01-21-23-57-12.jpg" alt="Lifestyle 2"></div>
+                <div class="gallery-item"><img src="assets/PHOTO-2026-01-21-23-57-12_2.jpg" alt="Lifestyle 3"></div>
+            </div>
+        </section>
+
+        <!-- Get Involved -->
+        <section id="visit" class="section cta-section">
+            <div class="container center">
+                <h2 class="cta-title">Be Part of the Journey</h2>
+                <p class="cta-text">Whether you’re a visitor, researcher, student, or heritage enthusiast.</p>
+                <button class="btn btn-primary large">Connect With Us</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer black-bg" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Coastal Connect</h3>
+                    <p>Preserving Heritage. Celebrating the Coast.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><a href="mailto:info@coastalconnect.gh.com">info@coastalconnect.gh.com</a></p>
+                    <p>+233 555 324 938</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">IG</a>
+                        <a href="#">FB</a>
+                        <a href="#">TT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Coastal Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget Placeholder -->
+    <div class="chat-widget">
+        <div class="chat-icon">💬</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
